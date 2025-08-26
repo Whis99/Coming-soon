@@ -1,0 +1,287 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(180deg, #1A234B 0%, #0e1738 100%);
+    color: white;
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 3rem;
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-image {
+    height: 100px;
+    width: auto;
+    max-width: 200px;
+    object-fit: contain;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: opacity 0.3s ease;
+}
+
+.nav-link:hover {
+    opacity: 0.8;
+}
+
+/* Main Content */
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 200px);
+    position: relative;
+    z-index: 10;
+}
+
+.content {
+    text-align: center;
+    max-width: 800px;
+    padding: 0 2rem;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    opacity: 0.9;
+    font-weight: 300;
+}
+
+.title {
+    font-size: 4rem;
+    font-weight: bold;
+    margin-bottom: 3rem;
+    letter-spacing: 3px;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+/* Countdown */
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    margin-bottom: 2rem;
+}
+
+.countdown-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.countdown-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    font-family: 'Courier New', monospace;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 1rem 1.5rem;
+    border-radius: 12px;
+    min-width: 120px;
+    display: block;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.countdown-label {
+    font-size: 0.9rem;
+    opacity: 0.7;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 500;
+}
+
+
+
+/* Abstract Shapes */
+.shapes {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Spheres */
+.shape-cluster {
+    position: absolute;
+}
+
+.top-left {
+    top: 15%;
+    left: 10%;
+}
+
+.top-left-2 {
+    top: 25%;
+    left: 15%;
+}
+
+.mid-right {
+    top: 40%;
+    right: 15%;
+}
+
+.sphere {
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #4A90E2, #0e1738);
+    box-shadow: 0 0 30px rgba(74, 144, 226, 0.3);
+    position: absolute;
+}
+
+.sphere.large {
+    width: 80px;
+    height: 80px;
+    top: 0;
+    left: 0;
+}
+
+.sphere.medium {
+    width: 60px;
+    height: 60px;
+    top: 70px;
+    left: 20px;
+}
+
+.sphere.small {
+    width: 40px;
+    height: 40px;
+    top: 120px;
+    left: 40px;
+}
+
+.top-left-2 .sphere.small {
+    top: 0;
+    left: 0;
+}
+
+.top-left-2 .sphere.medium {
+    top: 50px;
+    left: 30px;
+}
+
+.top-left-2 .sphere.small:last-child {
+    top: 100px;
+    left: 60px;
+}
+
+.mid-right .sphere.medium {
+    top: 0;
+    left: 0;
+}
+
+.mid-right .sphere.small {
+    top: 70px;
+    left: 20px;
+}
+
+.mid-right .sphere.medium:last-child {
+    top: 140px;
+    left: 40px;
+}
+
+/* Waves */
+.wave {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 120px;
+    background: linear-gradient(45deg, #4c6ce0, #0e1738);
+    border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+}
+
+.wave-1 {
+    bottom: 0;
+    height: 100px;
+    background: linear-gradient(45deg, #4c6ce0, #0e1738);
+    opacity: 0.8;
+}
+
+.wave-2 {
+    bottom: 0;
+    height: 80px;
+    background: linear-gradient(45deg, #4A5B9A, #4c6ce0);
+    opacity: 0.6;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header {
+        padding: 1.5rem 2rem;
+    }
+    
+    .title {
+        font-size: 2.5rem;
+        letter-spacing: 2px;
+    }
+    
+    .countdown {
+        gap: 1.5rem;
+    }
+    
+    .countdown-number {
+        font-size: 1.8rem;
+        min-width: 80px;
+        padding: 0.8rem 1rem;
+    }
+    
+    .countdown-label {
+        font-size: 0.8rem;
+    }
+    
+    .sphere.large {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .sphere.medium {
+        width: 45px;
+        height: 45px;
+    }
+    
+    .sphere.small {
+        width: 30px;
+        height: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .countdown {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .title {
+        font-size: 2rem;
+    }
+    
+    .subtitle {
+        font-size: 1rem;
+    }
+}
