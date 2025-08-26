@@ -32,21 +32,21 @@ A modern, responsive "Coming Soon" landing page with a countdown timer, built wi
 ### Changing the Launch Date
 In `script.js`, modify this line:
 ```javascript
-const targetDate = new Date('2024-12-31T23:59:59').getTime();
+const targetDate = new Date('2025-09-10T23:59:59').getTime();
 ```
 
 ### Changing Colors
 In `styles.css`, update these color values:
 - Primary background: `#1A234B` and `#2A3B7A`
-- Sphere colors: `#4A90E2` and `#2A3B7A`
-- Wave colors: `#3A4B8A` and `#4A5B9A`
+- Sphere colors: `#4A90E2` and `#0e1738`
+- Wave colors: `#4c6ce0` and `#4A5B9A`
 
 ### Changing Text
 In `index.html`, update:
 - Logo image: Replace `images/Prowebsa_transp.png` with your logo
 - Subtitle: "Something great is on the way"
-- Main title: "COMING SOON"
-- Navigation: "Say Hello"
+- Main title: "Prowebsa"
+- Secon title: "COMING SOON"
 
 ## Browser Support
 
